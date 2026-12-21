@@ -25,5 +25,6 @@ console.log(str.trim())
 
 console.log(specialname.replace('gupta', 'Agarwal'))
 
-const mypersonality = " Overthinker "
+const mypersonality = "    Overthinker     "
+console.log(mypersonality.trim())
 

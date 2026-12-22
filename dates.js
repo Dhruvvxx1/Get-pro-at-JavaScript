@@ -26,3 +26,4 @@ console.log(newDate.getMonth())
 console.log(newDate.getDay())
 console.log(newDate.getMonth()+1)
 `${newDate.getDay()} and the time `
+console.log(new date)

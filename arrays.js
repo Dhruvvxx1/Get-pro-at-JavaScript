@@ -73,3 +73,4 @@ let score6 = 600
 console.log(Array.of(score1,score2,score3))
 console.log(Array.of (score1 , score2))
 console.log (Array.of(score1, score2, score3, score4, score5,score6))
+console.log(Array.of(score4, score3,score6))

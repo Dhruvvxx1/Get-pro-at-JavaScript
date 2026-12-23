@@ -40,3 +40,31 @@ const myn2 = myArray.splice(1,3)
 console.log("C" , myArray)
 
 console.log(myn2)   
+
+//array part 2
+
+const MarvelHeros = ["Thor" , "Ironman" , "Superman"]
+const Dc_Heroes = ["Superman" , "Flash" , "Batman"]
+
+// MarvelHeros.push(Dc_Heroes)
+// console.log(MarvelHeros);
+
+ const allHeroes = Dc_Heroes.concat(MarvelHeros)
+console.log(allHeroes);
+
+const all_new_heroes = [...MarvelHeros, ...Dc_Heroes]  // thsi is the spread opertor it seprates every element 
+console.log(all_new_heroes)
+
+const anotherArray = [1 ,2 ,[3,4,5] ,8 ,[9,4, [3,5,[1,3]] ,[1,2]]]
+
+const real_another_Array = anotherArray.flat(Infinity)
+console.log(real_another_Array)    //flat breaks all the elements in one array
+
+console.log(Array.isArray("Dhruv"))
+console.log(Array.from("Dhruv"))
+//console.log(Array.from({name: Dhruv})) // Intersting 
+
+let score1 = 100 
+let score2 = 200 
+let score3 = 300
+console.log(Array.of(score1,score2,score3))

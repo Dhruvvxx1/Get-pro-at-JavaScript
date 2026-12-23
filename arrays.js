@@ -67,5 +67,9 @@ console.log(Array.from("Dhruv"))
 let score1 = 100 
 let score2 = 200 
 let score3 = 300
+let score4 = 400
+let score5 = 500
+let score6 = 600
 console.log(Array.of(score1,score2,score3))
 console.log(Array.of (score1 , score2))
+console.log (Array.of(score1, score2, score3, score4, score5,score6))

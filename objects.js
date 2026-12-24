@@ -24,7 +24,7 @@ const Jsuser = {
 Jsuser.Email = "genzzzzzdhruvxxx@gmail.com"
 //Object.freeze(Jsuser)
 Jsuser.Email ="genzdhruv@gmail.com"
-console.log(Jsuser)
+// console.log(Jsuser)
 
 Jsuser.greeting = function() {
     console.log("Hello Js User")
@@ -32,5 +32,49 @@ Jsuser.greeting = function() {
 Jsuser.greetingTwo = function() {
     console.log(`hello Js USer ${this.name}`)
 }
-console.log(Jsuser.greeting())
-console.log(Jsuser.greetingTwo())
+// console.log(Jsuser.greeting())
+// console.log(Jsuser.greetingTwo())
+
+//************************************ Object part 2 ************************************************************* */
+
+const VscodeUser = new Object()  //Singleton object
+//const VscodeUser1 = {}  // Non Singleton object
+// console.log(VscodeUser)
+// console.log(VscodeUser1)
+
+VscodeUser.id = "abc@123"
+VscodeUser.email = "user@gmail.com"
+VscodeUser.Name = "Spiderman"
+
+console.log(VscodeUser)
+
+const regularUser = {
+    email : "some@chatgpt.com",
+    fullname : {
+     username : {
+        firstname : 'Dhruv',
+        Lastname : 'Gupta'
+     }
+    }
+}
+console.log(regularUser.fullname.username.firstname)
+
+// to combine the objects 
+
+const obj1 = {
+    1 : "a" , 2 :"b"
+}
+ const obj2 = {
+    3 : 'c' , 4 : "d"
+ }
+//  const obj3 = Object.assign({} , obj1 , obj2) 
+//  console.log(obj3)  
+
+  const obj3 = { ...obj1 , ...obj2}
+  console.log(obj3)
+
+  console.log(Object.keys(VscodeUser))
+  console.log(Object.values(VscodeUser))
+  console.log(Objects.entries(VscodeUser))
+
+  console.log(VscodeUser.hasOwnProperty('id'))

@@ -70,11 +70,37 @@ const obj1 = {
 //  const obj3 = Object.assign({} , obj1 , obj2) 
 //  console.log(obj3)  
 
-  const obj3 = { ...obj1 , ...obj2}
-  console.log(obj3)
+//   const obj3 = { ...obj1 , ...obj2}
+//   console.log(obj3)
 
-  console.log(Object.keys(VscodeUser))
-  console.log(Object.values(VscodeUser))
-  console.log(Objects.entries(VscodeUser))
+//   console.log(Object.keys(VscodeUser))
+//   console.log(Object.values(VscodeUser))
+//   console.log(Objects.entries(VscodeUser))
 
-  console.log(VscodeUser.hasOwnProperty('id'))
+//   console.log(VscodeUser.hasOwnProperty('id'))
+
+  //*********************************************object part 3**********************************************8 
+  
+  const course = {
+    coursename : "js in hindi",
+    price : 1999,
+    CourseTeacher : "Dhruv"
+  }
+
+  const {CourseTeacher} = course
+  console.log(CourseTeacher);
+
+
+  // JSON 
+
+//   {
+//     "name " : "Dhruv "
+//     "course " : " js in english "
+//     "price " : 1000
+//   }    // json format 
+
+[
+    {} ,
+    {},
+    {}
+]

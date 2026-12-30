@@ -24,6 +24,6 @@ return number1 + number2
  function  loginUserName(username) {
     return `${username}  just logged in  `
  }
- console.log(loginUserName("Dhurv"))
+ console.log(loginUserName("Dhruv"))
  
 

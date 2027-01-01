@@ -25,5 +25,35 @@ return number1 + number2
     return `${username}  just logged in  `
  }
  console.log(loginUserName("Dhruv"))
- 
 
+ //Happy new year 2027
+
+ //**********************************functions 2  ?******************************************************** */
+ 
+function CalculateCartPrice (val1, val2, ...num1) {
+    return num1;
+}
+console.log(CalculateCartPrice(200 ,400,500,600))
+
+function CalculateCartPric ( ...num1) {
+    return num1;
+}
+console.log(CalculateCartPric(200 ,400,500,600))
+
+
+const myNewArray = [200,100,300,400]
+
+function returnsecondValue(getArray ) {
+    return getArray[1] 
+}
+console.log(returnsecondValue(myNewArray))
+
+const user = {
+    username : "Dhruv",
+    prices : 199
+}
+
+function HAndleObject(anyObject) {
+    console.log(`Username is ${anyObject.username} and the price is ${anyObject.prices} `)
+}
+HAndleObject(user)
